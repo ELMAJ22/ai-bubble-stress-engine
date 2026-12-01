@@ -9,7 +9,7 @@ A research project that measures how financially fragile the global AI investmen
 **[View the live dashboard](https://elmaj22.github.io/ai-bubble-stress-engine/)**: current score, history, and the evidence for and against.
 
 <!-- ABSI:START -->
-## Current reading (ABSI v0.2, data as of 2026-11-30)
+## Current reading (ABSI v0.2, data as of 2026-12-01)
 
 | | |
 |---|---|
@@ -23,7 +23,7 @@ A research project that measures how financially fragile the global AI investmen
 | Capex / monetization | 67 |
 | Valuation | 64 |
 | Profitability / cash flow | 60 |
-| Capital flow / financing | 44 |
+| Capital flow / financing | 43 |
 | Physical infrastructure | 35 |
 | Supply vs demand | 19 |
 
