@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "version": "ABSI v0.2",
-  "composite": 54.68,
+  "composite": 54.67,
   "confidence": 0.2522,
   "schemes": {
-    "Protocol weights": 54.68,
-    "Equal weights": 53.33,
-    "Valuation halved": 51.56
+    "Protocol weights": 54.67,
+    "Equal weights": 53.31,
+    "Valuation halved": 51.54
   },
   "components": {
     "V": 64.1,
@@ -14,7 +14,7 @@
     "S": 19.38,
     "P": 60.36,
     "E": 84.21,
-    "F": 43.37,
+    "F": 43.2,
     "I": 35.0
   },
   "indicators_used": 18,
