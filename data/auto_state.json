@@ -1,8 +1,8 @@
 {
   "ig_oas": {
-    "value": 0.97,
-    "obs": "2026-12-10",
-    "fetched": "2026-12-12",
+    "value": 0.99,
+    "obs": "2026-12-11",
+    "fetched": "2026-12-14",
     "source": "FRED IG spread"
   },
   "cape": {
