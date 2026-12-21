@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "version": "ABSI v0.2",
   "composite": 54.74,
   "confidence": 0.2522,
@@ -20,6 +20,7 @@
   "indicators_used": 18,
   "stale": {},
   "errors": [
-    "Shiller CAPE: multpl: fetch failed for https://www.multpl.com/shiller-pe: <urlopen; yale: CAPE 0.018722853569909235 outside plausible "
+    "Shiller CAPE: multpl: fetch failed for https://www.multpl.com/shiller-pe: <urlopen; yale: CAPE 0.018722853569909235 outside plausible ",
+    "FRED IG spread: fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM: HTTP Error 403: Forbidden"
   ]
 }
