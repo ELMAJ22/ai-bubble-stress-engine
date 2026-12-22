@@ -9,7 +9,7 @@ A research project that measures how financially fragile the global AI investmen
 **[View the live dashboard](https://elmaj22.github.io/ai-bubble-stress-engine/)**: current score, history, and the evidence for and against.
 
 <!-- ABSI:START -->
-## Current reading (ABSI v0.2, data as of 2026-12-21)
+## Current reading (ABSI v0.2, data as of 2026-12-22)
 
 | | |
 |---|---|
@@ -23,11 +23,11 @@ A research project that measures how financially fragile the global AI investmen
 | Capex / monetization | 67 |
 | Valuation | 64 |
 | Profitability / cash flow | 60 |
-| Capital flow / financing | 45 |
+| Capital flow / financing | 44 |
 | Physical infrastructure | 35 |
 | Supply vs demand | 19 |
 
-This is a **stress score, not a probability of a crash.** Low confidence means the number is a rough position, not a measurement. Last update had fetch problems: Shiller CAPE: multpl: fetch failed for https://www.multpl.com/shiller-pe: <urlopen; yale: CAPE 0.018722853569909235 outside plausible ; FRED IG spread: fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM: HTTP Error 403: Forbidden.
+This is a **stress score, not a probability of a crash.** Low confidence means the number is a rough position, not a measurement. Last update had fetch problems: Shiller CAPE: multpl: fetch failed for https://www.multpl.com/shiller-pe: <urlopen; yale: CAPE 0.018722853569909235 outside plausible .
 <!-- ABSI:END -->
 
 Evidence **against** the bubble thesis (Nvidia revenue +106% at 75% gross margin, lab revenue growing faster than capex, scarce leading-edge compute) is listed next to the supporting evidence in [`data/evidence_2026-10-02.json`](data/evidence_2026-10-02.json).
